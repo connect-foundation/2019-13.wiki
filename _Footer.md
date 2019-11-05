@@ -1,1 +1,0 @@
-https://www.notion.so/kkw01234/f112815d112e42b9985241ee10e1214d
