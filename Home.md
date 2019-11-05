@@ -1,3 +1,3 @@
-# Welcome to boostcamp group 13 Wiki!
+# 부스트캠프 13조 위키페이지
 
 ### 임문수, 김영준, 김건욱, 유진관
