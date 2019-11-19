@@ -8,6 +8,38 @@
 ## 📗 [Backlogs](https://docs.google.com/spreadsheets/d/1vdX0ST0n0q5z4IPQEFfo3HRPbFF0SwjxB0rnpmXcg7Q/edit#gid=0)
 ## 🤹 [기술 공유](https://github.com/connect-foundation/2019-13/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
 ## 💬 [데일리 스크럼](https://github.com/connect-foundation/2019-13/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+<table>
+  <tr>
+    <td align="center" >📅</td>
+    <td align="center" >MON</td>
+    <td align="center" >TUE</td>
+    <td align="center" >WED</td>
+    <td align="center" >THU</td>
+    <td align="center" >FRI</td>
+  </tr>
+  <tr>
+    <td align="center" >WEEK1</td>
+    <td align="center" >-</td>
+    <td align="center" ><a href="https://www.notion.so/9008e24118684d15a6d9f714cf7ebdd3">✅</a></td>
+    <td align="center" ><a href="">✅</a></td>
+    <td align="center" ><a href="">✅</a></td>
+    <td align="center" ><a href="">✅</a></td>
+  </tr>
+  <tr>
+    <td align="center" >WEEK2</td>
+    <td align="center" ><a href="">✅</a></td>
+    <td align="center" ><a href="">✅</a></td>
+    <td align="center" ><a href="">✅</a></td>
+    <td align="center" ><a href="">✅</a></td>
+    <td align="center" ><a href="">✅</a></td>
+  </tr>
+  <tr>
+    <td align="center" >WEEK3</td>
+    <td align="center" ><a href="">✅</a></td>
+    <td align="center" ><a href="">✅</a></td>
+  </tr>
+</table>
+
 ## 📝 [그라운드 룰](https://github.com/connect-foundation/2019-13/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 ## 🎨 [화면 기획서]()
 ## 🛠 [회고]()
