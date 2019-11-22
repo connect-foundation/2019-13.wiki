@@ -1,1 +1,1 @@
-hi
+![theducklogo](https://github.com/connect-foundation/2019-13/blob/master/docs/assets/duckicon.png)
