@@ -1,1 +1,2 @@
 ![theducklogo](https://github.com/connect-foundation/2019-13/blob/master/docs/assets/readme-banner.png)
+<a href="www.naver.com"><img src="https://github.com/connect-foundation/2019-13/blob/master/docs/assets/readme-banner.png"></img></a>
