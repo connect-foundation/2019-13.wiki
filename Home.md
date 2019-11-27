@@ -39,6 +39,13 @@
     <td align="center" ><a href="">✅</a></td>
     <td align="center" ><a href="">✅</a></td>
     <td align="center" ><a href="">✅</a></td>
+    <td align="center" ><a href="">✅</a></td>
+  </tr>
+  <tr>
+    <td align="center" >WEEK4</td>
+    <td align="center" ><a href="">✅</a></td>
+    <td align="center" ><a href="">✅</a></td>
+    <td align="center" ><a href="">✅</a></td>
   </tr>
 </table>
 
