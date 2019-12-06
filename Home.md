@@ -21,7 +21,7 @@
     <td align="center" >WEEK1</td>
     <td align="center" >-</td>
     <td align="center" ><a href="https://www.notion.so/9008e24118684d15a6d9f714cf7ebdd3">✅</a></td>
-    <td align="center" ><a href="">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191106-5709f955229c40f285f1e0e552c92ee5">✅</a></td>
     <td align="center" ><a href="">✅</a></td>
     <td align="center" ><a href="">✅</a></td>
   </tr>
