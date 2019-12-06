@@ -2,8 +2,7 @@
 ## Introduction
 ![](https://github.com/connect-foundation/2019-13/blob/master/docs/assets/duckicon.png)
 <br>
-### 블록코딩을 통해 코딩을 처음 접한 사람도 <br>재밌게 코딩할 수 있는 더덕이라구~
-
+#### 코딩을 어려워하는 사람들에게 블록 코딩을 통해 접근 장벽을 낮춰주는 서비스입니다. 더덕이랑 코딩해보자구~
 # Contents
 ## 📗 [Backlogs](https://docs.google.com/spreadsheets/d/1vdX0ST0n0q5z4IPQEFfo3HRPbFF0SwjxB0rnpmXcg7Q/edit#gid=0)
 ## 🤹 [기술 공유](https://github.com/connect-foundation/2019-13/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
