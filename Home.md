@@ -60,8 +60,8 @@
 </table>
 
 ## 📝 [그라운드 룰](https://github.com/connect-foundation/2019-13/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
-## 🎨 [화면 기획서]()
-## 🛠 [회고]()
+## 🎨 [화면 기획서](https://www.notion.so/kkw01234/1dc067ab080f48b280e3536eeeb5d1ce)
+## 🛠 [회고](https://www.notion.so/kkw01234/048dcee15068441c80de091829bf86cd)
 ## 👽 팀 
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
