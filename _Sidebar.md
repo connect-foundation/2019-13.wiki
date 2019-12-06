@@ -1,1 +1,2 @@
 <a href="https://github.com/connect-foundation/2019-13"><img src="https://github.com/connect-foundation/2019-13/blob/master/docs/assets/readme-banner.png"></img></a>
+- [메인 페이지](https://github.com/connect-foundation/2019-13/wiki)
