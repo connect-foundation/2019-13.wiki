@@ -35,26 +35,26 @@
   </tr>
   <tr>
     <td align="center" >WEEK3</td>
-    <td align="center" ><a href="">✅</a></td>
-    <td align="center" ><a href="">✅</a></td>
-    <td align="center" ><a href="">✅</a></td>
-    <td align="center" ><a href="">✅</a></td>
-    <td align="center" ><a href="">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191118-32438fe5fc2443b4b848066c0a197588">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191119-74b54307614a4b369ced51079740ede3">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191120-0cf0206af95f4fa29d34a980b0a59e9d">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191121-e47b530a0f4c48a9b60c0537cb461cfc">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191122-f63a8091ee27402caa112d02acb1571f">✅</a></td>
   </tr>
   <tr>
     <td align="center" >WEEK4</td>
-    <td align="center" ><a href="">✅</a></td>
-    <td align="center" ><a href="">✅</a></td>
-    <td align="center" ><a href="">✅</a></td>
-    <td align="center" ><a href="">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191125-f12c3816d86c42099eff113619cc5d15">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191126-700f8ea9842f46319e418ab9150fe7ee">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191127-d76fe4d5e24540b894205e70c3b53fa4">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191129-97c2eb1ff95d47a2b12347812d0221fe">✅</a></td>
   </tr>
   <tr>
     <td align="center" >WEEK5</td>
-    <td align="center" ><a href="">✅</a></td>
-    <td align="center" ><a href="">✅</a></td>
-    <td align="center" ><a href="">✅</a></td>
-    <td align="center" ><a href="">✅</a></td>
-    <td align="center" ><a href="">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191202-8ed97c383eea407d9dc745ddb2bdcfdd">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191203-38794ca121744c9599d5d9e2ae686968">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191204-3ba0077e63424ebd9a35f98fa3978d91">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191205-3b339b0e8a2246459aff44702ab55c71">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191206-f428bddb32b74df4ae889b7220c49564">✅</a></td>
   </tr>
 </table>
 
