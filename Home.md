@@ -46,6 +46,7 @@
     <td align="center" ><a href="https://www.notion.so/kkw01234/191125-f12c3816d86c42099eff113619cc5d15">✅</a></td>
     <td align="center" ><a href="https://www.notion.so/kkw01234/191126-700f8ea9842f46319e418ab9150fe7ee">✅</a></td>
     <td align="center" ><a href="https://www.notion.so/kkw01234/191127-d76fe4d5e24540b894205e70c3b53fa4">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191128-37c34a160dad47c3b3dd24b22daa4587">✅</a></td>
     <td align="center" ><a href="https://www.notion.so/kkw01234/191129-97c2eb1ff95d47a2b12347812d0221fe">✅</a></td>
   </tr>
   <tr>
