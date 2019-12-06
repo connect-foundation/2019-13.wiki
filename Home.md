@@ -62,6 +62,9 @@
 ## 📝 [그라운드 룰](https://github.com/connect-foundation/2019-13/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 ## 🎨 [화면 기획서](https://www.notion.so/kkw01234/1dc067ab080f48b280e3536eeeb5d1ce)
 ## 🛠 [회고](https://www.notion.so/kkw01234/048dcee15068441c80de091829bf86cd)
+- [2주차 회고록](https://www.notion.so/kkw01234/2-3564fc1889bc4c418ff9ea9f6a0c6eb0)
+- [3주차 회고록](https://www.notion.so/kkw01234/3-dff38bd413aa4776983cddf953812cbb)
+- [4주차 회고록](https://www.notion.so/kkw01234/4-d32534af924140c9b78ee8ddb4dfa37c)
 ## 👽 팀 
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
