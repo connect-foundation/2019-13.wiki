@@ -64,6 +64,14 @@
     <td align="center" ><a href="https://www.notion.so/kkw01234/191212-9c95652e65b948098009bc25571be812">✅</a></td>
     <td align="center" ><a href="https://www.notion.so/kkw01234/191213-85e1c839c2b14c4ab60ad717d4e38fdf">✅</a></td>
   </tr>
+ <tr>
+    <td align="center" >WEEK7</td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191216-89da45a7fc6441bc817fe2bb6f4a823a">✅</a></td>
+    <td align="center" ><a href=""></a></td>
+    <td align="center" ><a href=""></a></td>
+    <td align="center" ><a href=""></a></td>
+    <td align="center" ><a href=""></a></td>
+  </tr>
 </table>
 
 ## 📝 [그라운드 룰](https://github.com/connect-foundation/2019-13/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
