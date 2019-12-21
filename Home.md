@@ -67,10 +67,10 @@
  <tr>
     <td align="center" >WEEK7</td>
     <td align="center" ><a href="https://www.notion.so/kkw01234/191216-89da45a7fc6441bc817fe2bb6f4a823a">✅</a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191217-02840f2280a040c696c39c0fd581f385"></a></td>
     <td align="center" ><a href=""></a></td>
-    <td align="center" ><a href=""></a></td>
-    <td align="center" ><a href=""></a></td>
-    <td align="center" ><a href=""></a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191219-2d4d7e745e2b47ffa19f4254f233a6c9"></a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191220-4fd61d1f8bf34437aac8abaae69dc6e9"></a></td>
   </tr>
 </table>
 
