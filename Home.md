@@ -4,6 +4,7 @@
 <br>
 #### 코딩을 어려워하는 사람들에게 블록 코딩을 통해 접근 장벽을 낮춰주는 서비스입니다. 더덕이랑 코딩해보자구~
 # Contents
+## [기술스택](https://www.notion.so/kkw01234/d2b6b693414a40dca4f7a78b9fa9c103)
 ## 📗 [Backlogs](https://docs.google.com/spreadsheets/d/1vdX0ST0n0q5z4IPQEFfo3HRPbFF0SwjxB0rnpmXcg7Q/edit#gid=0)
 ## 🤹 [기술 공유](https://github.com/connect-foundation/2019-13/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
 ## 💬 [데일리 스크럼](https://github.com/connect-foundation/2019-13/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
