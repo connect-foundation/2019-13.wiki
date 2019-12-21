@@ -60,17 +60,17 @@
     <td align="center" >WEEK6</td>
     <td align="center" ><a href="https://www.notion.so/kkw01234/191209-3f0f26bfd44a4a04934a662e9671b47c">✅</a></td>
     <td align="center" ><a href="https://www.notion.so/kkw01234/191210-192c7fc86cbb40c9a5923c51fa6131d5">✅</a></td>
-    <td align="center" ><a href=""></a></td>
+    <td align="center" ><a href="">❌</a></td>
     <td align="center" ><a href="https://www.notion.so/kkw01234/191212-9c95652e65b948098009bc25571be812">✅</a></td>
     <td align="center" ><a href="https://www.notion.so/kkw01234/191213-85e1c839c2b14c4ab60ad717d4e38fdf">✅</a></td>
   </tr>
  <tr>
     <td align="center" >WEEK7</td>
     <td align="center" ><a href="https://www.notion.so/kkw01234/191216-89da45a7fc6441bc817fe2bb6f4a823a">✅</a></td>
-    <td align="center" ><a href="https://www.notion.so/kkw01234/191217-02840f2280a040c696c39c0fd581f385"></a></td>
-    <td align="center" ><a href=""></a></td>
-    <td align="center" ><a href="https://www.notion.so/kkw01234/191219-2d4d7e745e2b47ffa19f4254f233a6c9"></a></td>
-    <td align="center" ><a href="https://www.notion.so/kkw01234/191220-4fd61d1f8bf34437aac8abaae69dc6e9"></a></td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191217-02840f2280a040c696c39c0fd581f385"></a>✅</td>
+    <td align="center" ><a href=""></a>❌</td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191219-2d4d7e745e2b47ffa19f4254f233a6c9"></a>✅</td>
+    <td align="center" ><a href="https://www.notion.so/kkw01234/191220-4fd61d1f8bf34437aac8abaae69dc6e9"></a>✅</td>
   </tr>
 </table>
 
