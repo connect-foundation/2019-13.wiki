@@ -6,7 +6,9 @@
 #### 코딩을 어려워하는 사람들에게 블록 코딩을 통해 접근 장벽을 낮춰주는 서비스입니다. 더덕이랑 코딩해보자구~
 #### Scratch clone
 # Contents
-## 🔧[기술스택](https://www.notion.so/kkw01234/d2b6b693414a40dca4f7a78b9fa9c103)
+## 📃 [기획서](https://www.notion.so/kkw01234/The-Duck-7a34da9d1d1b4ad9b068c897318292ca)
+## 🎨 [화면 기획서](https://www.notion.so/kkw01234/1dc067ab080f48b280e3536eeeb5d1ce)
+## 🔧 [기술스택](https://www.notion.so/kkw01234/d2b6b693414a40dca4f7a78b9fa9c103)
 ## 📗 [Backlogs](https://docs.google.com/spreadsheets/d/1vdX0ST0n0q5z4IPQEFfo3HRPbFF0SwjxB0rnpmXcg7Q/edit#gid=0)
 ## 🤹 [기술 공유](https://github.com/connect-foundation/2019-13/wiki/%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
 ## 💬 [데일리 스크럼](https://github.com/connect-foundation/2019-13/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
@@ -78,7 +80,7 @@
 </table>
 
 ## 📝 [그라운드 룰](https://github.com/connect-foundation/2019-13/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
-## 🎨 [화면 기획서](https://www.notion.so/kkw01234/1dc067ab080f48b280e3536eeeb5d1ce)
+
 ## 🛠 [회고](https://www.notion.so/kkw01234/048dcee15068441c80de091829bf86cd)
 - [2주차 회고록](https://www.notion.so/kkw01234/2-3564fc1889bc4c418ff9ea9f6a0c6eb0)
 - [3주차 회고록](https://www.notion.so/kkw01234/3-dff38bd413aa4776983cddf953812cbb)
