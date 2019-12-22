@@ -4,7 +4,7 @@
 ![](https://github.com/connect-foundation/2019-13/blob/master/docs/assets/duckicon.png)
 <br>
 #### 코딩을 어려워하는 사람들에게 블록 코딩을 통해 접근 장벽을 낮춰주는 서비스입니다. 더덕이랑 코딩해보자구~
-##### Scratch clone
+#### Scratch clone
 # Contents
 ## 🔧[기술스택](https://www.notion.so/kkw01234/d2b6b693414a40dca4f7a78b9fa9c103)
 ## 📗 [Backlogs](https://docs.google.com/spreadsheets/d/1vdX0ST0n0q5z4IPQEFfo3HRPbFF0SwjxB0rnpmXcg7Q/edit#gid=0)
