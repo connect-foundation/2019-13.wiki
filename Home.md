@@ -1,4 +1,5 @@
 # The Duck `WIKI📑`
+[페이지로 가기](https://theduck.kr)
 ## Introduction
 ![](https://github.com/connect-foundation/2019-13/blob/master/docs/assets/duckicon.png)
 <br>
